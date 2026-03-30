@@ -1,3 +1,4 @@
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js"></script>
 <!DOCTYPE html>
 <html>
 <head>
@@ -11,13 +12,14 @@
         <h2>Lista de Tarefas <img src="images/icon.png"></h2>
         <div class="row">
             <input type="text" id="input-box" placeholder="Escreva sua tarefa">
-            <button onclick="addTask()">Adicionar</button>
+            <button id="addBtn">Add</button>
         </div>
         <ul id="list-container">
             <!-- <li class="checked">1ª Tarefa</li>
             <li>2ª Tarefa</li>
             <li>3ª Tarefa</li> -->
         </ul>
+        <ul id="list"></ul>
     </div>
 </div>
 <script src="script.js"></script>
